@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yukai Qi</title>
+  <meta name="description" content="Yukai Qi is an M.S. Robotics student at the University of Michigan working on humanoid whole-body control and dexterous manipulation.">
+  <meta name="author" content="Yukai Qi">
+  <!-- Not public yet: keeps search engines from listing the site or following its links. Delete this line to go public. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yukai Qi">
+  <meta property="og:description" content="M.S. Robotics student at the University of Michigan. Humanoid whole-body control and dexterous manipulation.">
+  <!-- TODO when going public: make this absolute, https://yukai233333.github.io/PersonalWebpage/assets/img/og.jpg -->
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    // pick the theme before the first paint: saved choice, otherwise the system setting
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preload" href="assets/fonts/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/bigger-picture.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/vendor/bigger-picture.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+  <!-- Icons from Lucide (ISC License) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
+  </svg>
+
+  <header class="topbar" data-topbar>
+    <div class="topbar-inner">
+      <a class="topbar-name" href="#top">Yukai Qi</a>
+      <nav class="topbar-nav" aria-label="Sections">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a class="keep" href="assets/Yukai_Qi_CV.pdf" target="_blank" rel="noopener">CV</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch between light and dark theme">
+        <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+        <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="page" id="top">
+
+    <!-- ===================== About ===================== -->
+    <!-- Cover photo: a wide crop of assets/img/yukai-qi.webp; clicking it opens the whole photo in the lightbox -->
+    <a class="cover" href="assets/img/yukai-qi.webp" data-photo data-w="2560" data-h="1729"
+       data-alt="Yukai Qi standing on a rock in front of a snow-covered mountain" aria-label="Photo of Yukai Qi, opens larger">
+      <img src="assets/img/yukai-qi-cover-1200.webp"
+           srcset="assets/img/yukai-qi-cover-1200.webp 1200w, assets/img/yukai-qi-cover-2000.webp 2000w"
+           sizes="(max-width: 600px) 190vw, 848px" alt="" width="2000" height="667" fetchpriority="high">
+    </a>
+    <section class="bio">
+      <div class="bio-text">
+        <h1 class="name" data-name>Yukai Qi</h1>
+        <!-- Optional: add your Chinese name, e.g. <h1 class="name">Yukai Qi <span class="name-cn">中文名</span></h1> -->
+        <p>
+          I'm a first-year master's student in <a href="https://robotics.umich.edu/">Robotics</a> at the University of Michigan.
+          I work on humanoid robots, mostly whole-body control and dexterous manipulation, and I'm especially interested in
+          learning these skills from human motion data in a way that carries over to real hardware.
+        </p>
+        <p>
+          Before Michigan, I spent spring and summer 2026 at <a href="https://noitomrobotics.com/">Noitom Robotics</a> in Shenzhen
+          working with <a href="https://leihan.org/">Lei Han</a> and
+          <a href="https://scholar.google.com/citations?user=Rvd2OoAAAAAJ&amp;hl=en">Yinzhao Dong</a>. There I helped
+          build a large human–object motion dataset, a retargeting pipeline that maps it onto different humanoid hands, and
+          depth-based manipulation policies for the Unitree G1. In summer 2025 I was at the University of Notre Dame with
+          Mengxue Hou, working on active 3D Gaussian Splatting for grasping. I did my undergrad at Huazhong University of
+          Science and Technology (HUST), with degrees in Mechanical Engineering and Computer Science.
+        </p>
+        <p class="looking">I'm looking for research internships for Summer 2027.</p>
+        <p class="bio-links">
+          <a href="mailto:yukaiq@umich.edu">Email</a> &nbsp;/&nbsp;
+          <a href="assets/Yukai_Qi_CV.pdf" target="_blank" rel="noopener">CV</a> &nbsp;/&nbsp;
+          <a href="https://www.linkedin.com/in/yukaiqi" target="_blank" rel="noopener">LinkedIn</a>
+          <!-- TODO: add these once the profiles exist
+          &nbsp;/&nbsp; <a href="https://scholar.google.com/citations?user=XXXX">Scholar</a>
+          &nbsp;/&nbsp; <a href="https://github.com/XXXX">GitHub</a> -->
+        </p>
+      </div>
+      <figure class="bio-figure">
+        <!-- Live MuJoCo demo: assets/sim/grasp-widget.js is loaded lazily by main.js -->
+        <div class="sim" data-sim>
+          <img class="sim-poster" src="assets/sim/poster.webp" alt="A Shadow Hand above a small table with a can, a block and a ball" width="640" height="576">
+          <button class="sim-start" type="button" data-sim-start hidden>Run the simulation</button>
+          <span class="sim-status" data-sim-status aria-live="polite"></span>
+        </div>
+        <figcaption>
+          A live <a href="https://mujoco.org/">MuJoCo</a> simulation, running in your browser.
+          <span class="for-mouse">Click an object to grasp it, click the table to put it down, drag to turn the view.</span>
+          <span class="for-touch">Tap an object to grasp it, tap the table to put it down.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ===================== News ===================== -->
+    <section class="section" id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li><span class="news-date">Nov 2026</span><span>Posted a preview of my ongoing work on <a href="#ongoing">whole-body dexterous grasping</a>.</span></li>
+        <li><span class="news-date">Sep 2026</span><span><a href="#adapt">AdaPT</a> was accepted to CoRL 2026.</span></li>
+        <li><span class="news-date">Aug 2026</span><span>Started my M.S. in Robotics at the University of Michigan.</span></li>
+        <li><span class="news-date">Jun 2026</span><span>Graduated from HUST.</span></li>
+        <li><span class="news-date">Apr 2026</span><span>Joined <a href="https://noitomrobotics.com/">Noitom Robotics</a> as an intern, working on whole-body humanoid manipulation.</span></li>
+        <li><span class="news-date">Jun 2025</span><span>Started a summer research internship at the University of Notre Dame.</span></li>
+      </ul>
+    </section>
+
+    <!-- ===================== Research ===================== -->
+    <section class="section" id="research">
+      <h2>Research</h2>
+      <p class="section-intro">
+        I'm interested in humanoid whole-body control, dexterous manipulation, and learning both from human motion.
+        Work I co-led is <span class="hl">highlighted</span>; * denotes equal contribution.
+      </p>
+
+      <div class="papers">
+        <!-- ---------- Whole-body manipulation (co-first author) ---------- -->
+        <article class="paper highlighted" id="whole-body" data-hover-video>
+          <div class="paper-media">
+            <a class="thumb" href="assets/media/umr-real.mp4" data-gallery="g-umr" aria-label="Watch the videos for this paper">
+              <img src="assets/media/umr-handover.webp" alt="Unitree G1 with dexterous hands handing a can to a person" width="960" height="540" loading="lazy">
+              <!-- all real-robot clips in one video (43 s): can, bottle, bowl, then two multi-object tasks -->
+              <video data-src="assets/media/umr-real.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+            </a>
+          </div>
+          <div class="paper-info">
+            <span class="paper-title">Learning Whole-Body Humanoid Manipulation from High-Fidelity Human Motion Data</span>
+            <div class="paper-authors" data-authors>
+              <a href="https://scholar.google.com/citations?user=Rvd2OoAAAAAJ&amp;hl=en">Y. Dong</a>*, <strong>Y. Qi*</strong>, Y. Liu, G. Cao,
+              <span class="authors-more">W. Yan, R. Yu, L. Chen, G. Zhao, Y. Gu, Y. Tian, T. Wu, R. Dai,</span>
+              <a href="https://leihan.org/">L. Han</a>
+            </div>
+            <!-- Update the status when you resubmit, e.g. <em>Under review</em> -->
+            <div class="paper-venue"><em>Under revision</em>, 2026</div>
+            <div class="paper-links">
+              <button class="linklike" type="button" data-gallery-open="g-umr">videos</button> /
+              <button class="linklike" type="button" data-toggle="umr-details" aria-expanded="false" aria-controls="umr-details">details</button>
+            </div>
+            <p class="paper-desc">
+              We record <b>51,853</b> contact-rich body–finger–object trajectories (about 280 hours), retarget them to three
+              humanoid–hand embodiments with UMR, a configuration-agnostic IK method, and distill a privileged RL teacher into a
+              depth-only student that runs on a real Unitree G1 with Inspire hands. UMR reaches <b>98.99%</b> retargeting success
+              at 137.68 FPS, <b>8.45×</b> faster than direct optimization; the student reaches <b>90%</b> and 60% success on real
+              single- and multi-object tasks.
+            </p>
+            <div class="paper-extra" id="umr-details" hidden>
+              <p>
+                <b>My part.</b> I co-led the data capture, co-developed UMR, and built the two-stage PPO pipeline: an asymmetric
+                actor–critic teacher with privileged state, distilled into a depth-only student with a GRU through feature and
+                action distillation.
+              </p>
+              <figure class="figure">
+                <img src="assets/img/umr-overview.webp" alt="Overview: human motion dataset, retargeting, teacher and student policies" width="1800" height="696" loading="lazy">
+                <figcaption>Overview: human data, UMR retargeting, privileged teacher, depth-based student.</figcaption>
+              </figure>
+              <figure class="figure">
+                <img src="assets/img/umr-retarget.webp" alt="One human demonstration retargeted onto three humanoid embodiments" width="1800" height="599" loading="lazy">
+                <figcaption>One demonstration retargeted to G1-Inspire, Galaxea R1-Sharpe and PND Adam-Apex.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- ---------- AdaPT (CoRL 2026) ---------- -->
+        <article class="paper" id="adapt" data-hover-video>
+          <div class="paper-media">
+            <a class="thumb" href="assets/media/adapt-rally.mp4" data-gallery="g-adapt" aria-label="Watch the AdaPT video">
+              <img src="assets/media/adapt-rally.webp" alt="Humanoid robot playing a tennis rally on an indoor court" width="960" height="540" loading="lazy">
+              <video data-src="assets/media/adapt-rally.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+            </a>
+          </div>
+          <div class="paper-info">
+            <a class="paper-title" href="https://arxiv.org/abs/2608.20087" target="_blank" rel="noopener">Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking</a>
+            <div class="paper-authors" data-authors>
+              T. Huang*, R. Liu*, J. Ren, H. Wang, F. Jia, <strong>Y. Qi</strong>,
+              <span class="authors-more">K. Yin, W. Zeng, L. Chen, X. Li, T. Wu, K. Li, R. Dai, J. Wang, <a href="https://leihan.org/">L. Han</a>,</span>
+              J. Pang
+            </div>
+            <div class="paper-venue"><em>CoRL</em>, 2026</div>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2608.20087" target="_blank" rel="noopener">arXiv</a> /
+              <button class="linklike" type="button" data-gallery-open="g-adapt">video</button> /
+              <button class="linklike" type="button" data-toggle="adapt-bib" aria-expanded="false" aria-controls="adapt-bib">bibtex</button> /
+              <button class="linklike" type="button" data-toggle="adapt-details" aria-expanded="false" aria-controls="adapt-details">details</button>
+            </div>
+            <p class="paper-desc">
+              AdaPT learns professional serve and rally styles from broadcast video. A planner generates stylized motion and a
+              tracker executes it, on the Unitree G1 and the full-size Dobot Atom. I worked on sim-to-real transfer and
+              real-robot deployment.
+            </p>
+            <!-- TODO: replace with the official BibTeX from arXiv (full author names) -->
+            <div class="bibtex" id="adapt-bib" hidden>
+              <button class="linklike copy" type="button" data-copy>copy</button>
+<pre><code>@inproceedings{huang2026adapt,
+  title     = {Towards Professional Tennis Styles for Humanoid Robots
+               with Adaptive Motion Planning and Tracking},
+  author    = {Huang, T. and Liu, R. and Ren, J. and Wang, H. and Jia, F. and
+               Qi, Yukai and Yin, K. and Zeng, W. and Chen, L. and Li, X. and
+               Wu, T. and Li, K. and Dai, R. and Wang, J. and Han, L. and Pang, J.},
+  booktitle = {Conference on Robot Learning (CoRL)},
+  year      = {2026},
+  eprint    = {2608.20087},
+  archivePrefix = {arXiv}
+}</code></pre>
+            </div>
+            <div class="paper-extra" id="adapt-details" hidden>
+              <p>
+                <b>My part.</b> Training the tracker under randomized execution speeds, a learned motion-speed adapter that
+                conditions the planner so autoregressive errors don't pile up under noisy perception, and deployment on both
+                robots, including serving in the wild from a single camera and a consumer tracker with no motion capture.
+              </p>
+              <figure class="figure">
+                <img src="assets/img/adapt-styles.webp" alt="Stylized rally and serve motions performed by humanoids in simulation" width="1656" height="866" loading="lazy">
+                <figcaption>Rally and serve styles learned from broadcast footage of professional players.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- ---------- Ongoing work (not released yet) ---------- -->
+        <article class="paper highlighted" id="ongoing" data-hover-video>
+          <div class="paper-media">
+            <!-- cover = title card of the video; hover plays a 15 s preview; click opens the full video -->
+            <a class="thumb" href="assets/media/dexgrasp.mp4" data-gallery="g-ongoing" aria-label="Watch the full video of the ongoing work">
+              <img src="assets/media/dexgrasp-cover.webp" alt="Title card: Whole-Body Dexterous Grasping, Unitree G1 humanoid with BrainCo Revo2 and Wuji hands" width="1280" height="720" loading="lazy">
+              <video data-src="assets/media/dexgrasp-preview.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+            </a>
+          </div>
+          <div class="paper-info">
+            <span class="paper-title">Whole-Body Dexterous Grasping</span>
+            <div class="paper-venue"><em>Ongoing work</em>, 2026</div>
+            <div class="paper-links">
+              <button class="linklike" type="button" data-gallery-open="g-ongoing">video (1:48)</button> /
+              <a href="mailto:yukaiq@umich.edu?subject=Whole-body%20dexterous%20grasping">ask me about it</a>
+            </div>
+            <p class="paper-desc">
+              A whole-body grasping policy for the Unitree G1 that tracks human grasping motions with two different dexterous
+              hands, the BrainCo Revo2 and the Wuji Hand. Each hand gets its own policy: the Revo2 policy is trained on
+              <b>3,653</b> motions of 71 objects and the Wuji policy on <b>1,003</b> motions of 45 objects. Every clip in the video
+              is a successful rollout in physics simulation, played at 1×. Not released yet.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== Projects ===================== -->
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project" data-hover-video>
+          <button class="thumb project-thumb" type="button" data-project="p-3dgs" aria-label="Details: Grasp-Aware Active 3D Gaussian Splatting">
+            <img src="assets/media/active3dgs-grasp.webp" alt="Kinova arm grasping a can selected on screen" width="960" height="540" loading="lazy">
+            <video data-src="assets/media/active3dgs-grasp.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </button>
+          <h3 class="project-title"><button class="linklike" type="button" data-project="p-3dgs">Grasp-Aware Active 3D Gaussian Splatting</button></h3>
+          <p class="project-meta">University of Notre Dame, 2025</p>
+          <p class="project-desc">Adds a learnable graspness value to 3D Gaussian Splatting and uses rendering uncertainty to choose the next camera view for grasping.</p>
+          <p class="project-tags">3DGS · active perception · ROS 2</p>
+        </article>
+
+        <article class="project">
+          <button class="thumb project-thumb" type="button" data-project="p-go2" aria-label="Details: Language-Driven Quadruped Navigation">
+            <img src="assets/img/go2-robot.webp" alt="Unitree Go2 quadruped connected to a laptop in the lab" width="1200" height="750" loading="lazy">
+          </button>
+          <h3 class="project-title"><button class="linklike" type="button" data-project="p-go2">Language-Driven Quadruped Navigation</button></h3>
+          <p class="project-meta">Bachelor's thesis, HUST, 2026</p>
+          <p class="project-desc">An LLM agent that turns natural-language instructions into validated motion commands for a Unitree Go2.</p>
+          <p class="project-tags">VLM · LLM agents · Unitree Go2</p>
+        </article>
+
+        <article class="project" data-hover-video>
+          <button class="thumb project-thumb" type="button" data-project="p-armlab" aria-label="Details: Armlab, sorting and stacking blocks with a robot arm">
+            <img src="assets/media/armlab-preview.webp" alt="A robot arm beside a rainbow-ordered block stack, and a block tower taller than the arm" width="960" height="540" loading="lazy">
+            <!-- both competition runs side by side, sped up 8x and 3x -->
+            <video data-src="assets/media/armlab-preview.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </button>
+          <h3 class="project-title"><button class="linklike" type="button" data-project="p-armlab">Armlab: Sorting and Stacking Blocks with a Robot Arm</button></h3>
+          <p class="project-meta">University of Michigan, ROB 550, 2026</p>
+          <p class="project-desc">From the course competition: the arm rebuilds scattered blocks into a rainbow-ordered stack, then lifts a whole stack onto a tall tower.</p>
+          <p class="project-tags">robot arm · perception · pick-and-place</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== Experience & Education ===================== -->
+    <section class="section" id="experience">
+      <h2>Experience</h2>
+      <div class="cv-list">
+        <div class="cv-row">
+          <div class="cv-when">Apr – Aug 2026</div>
+          <div class="cv-what">
+            <div><strong><a href="https://noitomrobotics.com/">Noitom Robotics</a></strong>, Shenzhen</div>
+            <div>Algorithm Engineer Intern, whole-body dexterous manipulation. Mentors: <a href="https://leihan.org/">Dr. Lei Han</a> and
+              <a href="https://scholar.google.com/citations?user=Rvd2OoAAAAAJ&amp;hl=en">Dr. Yinzhao Dong</a></div>
+            <div class="cv-desc">Human motion data, cross-embodiment retargeting, and teacher–student RL on a real G1 with dexterous hands. Co-first author on the manipulation paper; contributed to AdaPT (CoRL 2026).</div>
+          </div>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Nov 2025 – Jun 2026</div>
+          <div class="cv-what">
+            <div><strong>Huazhong University of Science and Technology</strong>, Wuhan</div>
+            <div>Bachelor's thesis. Advisor: Prof. Yiqun Li</div>
+            <div class="cv-desc">A VLM + LLM agent for language-driven navigation on a Unitree Go2.</div>
+          </div>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Jun – Sep 2025</div>
+          <div class="cv-what">
+            <div><strong>University of Notre Dame</strong>, Notre Dame, IN</div>
+            <div>Research Intern (iSURE), ROAR Lab. Advisor: Prof. Mengxue Hou</div>
+            <div class="cv-desc">Grasp-aware active 3D Gaussian Splatting; ROS 2 grasping stack on a Kinova Gen3.</div>
+          </div>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Sep 2024 – Sep 2025</div>
+          <div class="cv-what">
+            <div><strong>Huazhong University of Science and Technology</strong>, Wuhan</div>
+            <div>Undergraduate Researcher. Advisor: Prof. Haitao Zhang</div>
+            <div class="cv-desc">Perception for unmanned surface vehicles: segmentation under reflections, efficient video segmentation.</div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="h2-follow" id="education">Education</h2>
+      <div class="cv-list">
+        <div class="cv-row">
+          <div class="cv-when">Aug 2026 – Apr 2028</div>
+          <div class="cv-what">
+            <div><strong>University of Michigan</strong>, Ann Arbor</div>
+            <div>M.S. in Robotics <span class="muted">(expected Apr 2028)</span></div>
+          </div>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Sep 2022 – Jun 2026</div>
+          <div class="cv-what">
+            <div><strong>Huazhong University of Science and Technology (HUST)</strong>, Wuhan</div>
+            <div>B.E. in Mechanical Design, Manufacturing and Automation (Robotics Track), GPA 3.87/4.0</div>
+            <div>B.E. in Computer Science and Technology (dual degree), GPA 3.81/4.0</div>
+            <div class="cv-desc">Selected courses: Computer Vision (98), Robot Simulation and Programming (98), Dynamics of Mechanical Systems (95), Robotics (93), Algorithm Design and Analysis (89).</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Honors & Skills ===================== -->
+    <section class="section" id="honors">
+      <h2>Honors &amp; Skills</h2>
+      <div class="two-col">
+        <div>
+          <h3 class="h3">Honors</h3>
+          <ul class="honors">
+            <li><span class="year">2025</span><span>National Scholarship, Ministry of Education of China (top 0.2%)</span></li>
+            <li><span class="year">2025</span><span>Merit Student, HUST (top 5%)</span></li>
+            <li><span class="year">2024</span><span>Scholarship for Academic Performance, HUST (top 10%)</span></li>
+            <li><span class="year">2024</span><span>National Third Prize, 15th Lanqiao Cup Electronics Design Competition</span></li>
+            <li><span class="year">2023</span><span>Jiyuan Scholarship (enterprise-sponsored), HUST (top 10%)</span></li>
+            <li><span class="year">2023</span><span>Scholarship for Extra-curricular Activities and Sports, HUST</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="h3">Skills</h3>
+          <dl class="skills">
+            <dt>Learning and control</dt>
+            <dd>PyTorch, reinforcement learning (PPO, asymmetric actor–critic, policy distillation), imitation from human motion, motion retargeting and IK, sim-to-real transfer</dd>
+            <dt>Robotics and simulation</dt>
+            <dd>ROS 2, Isaac Lab, MuJoCo, Unitree G1, Dobot Atom, Kinova Gen3, optical-inertial motion capture</dd>
+            <dt>Perception and 3D</dt>
+            <dd>3D Gaussian Splatting, camera calibration, SAM, XMem, YOLOv8, GraspNet</dd>
+            <dt>Languages and tools</dt>
+            <dd>Python, C/C++, MATLAB/Simulink, SolidWorks, ANSYS</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Contact ===================== -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p class="section-intro">Email is the best way to reach me: <a href="mailto:yukaiq@umich.edu">yukaiq@umich.edu</a>.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Last updated November 2026. Layout adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron's website</a>.
+  </footer>
+
+  <!-- ===================== Project details dialog ===================== -->
+  <dialog class="modal" data-modal aria-label="Project details">
+    <button class="modal-close" type="button" data-modal-close aria-label="Close"><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="modal-content" data-modal-content></div>
+  </dialog>
+
+  <!-- ===================== Video galleries (opened in the lightbox) ===================== -->
+  <template id="g-umr">
+    <figure data-src="assets/media/umr-real.mp4" data-poster="assets/media/umr-real.webp">Real-world results on a Unitree G1 with Inspire hands, all from the depth-only student policy: handing a can to a person, picking up a bottle, grasping a bowl, and two multi-object tasks. The inset shows the depth image the policy sees.</figure>
+    <figure data-src="assets/media/umr-isaaclab.mp4" data-poster="assets/media/umr-isaaclab.webp" data-w="1440" data-h="660">Teacher training in Isaac Lab on the three embodiments.</figure>
+  </template>
+  <template id="g-adapt">
+    <figure data-src="assets/media/adapt-rally.mp4" data-poster="assets/media/adapt-rally.webp">AdaPT: a humanoid rally in a style learned from broadcast video.</figure>
+  </template>
+  <template id="g-ongoing">
+    <figure data-src="assets/media/dexgrasp.mp4" data-poster="assets/media/dexgrasp-cover.webp" data-w="1280" data-h="720">Whole-body dexterous grasping on a Unitree G1 with BrainCo Revo2 and Wuji hands. Physics simulation; every clip is a successful rollout, played at 1×.</figure>
+  </template>
+
+  <!-- ===================== Project details (dialog content) ===================== -->
+  <template id="p-3dgs">
+    <h2>Grasp-Aware Active 3D Gaussian Splatting</h2>
+    <p class="modal-meta">University of Notre Dame (iSURE), Jun – Sep 2025. Advisor: Prof. Mengxue Hou</p>
+    <video src="assets/media/active3dgs-grasp.mp4" poster="assets/media/active3dgs-grasp.webp" muted loop playsinline autoplay controls></video>
+    <p>The question: can a 3D scene representation tell a robot where to look next so that it grasps better?</p>
+    <ul>
+      <li><b>Graspness in 3D.</b> Each Gaussian gets a learnable graspness value, and a modified rasterizer renders a graspness map next to RGB and depth. It is supervised by GraspNet, so graspability lives in the 3D representation instead of being re-detected in every image.</li>
+      <li><b>Next-view planning.</b> Aleatoric uncertainty comes from rendering under perturbed viewpoints, which highlights geometric discontinuities; epistemic uncertainty comes from perturbing the latent and re-sampling the reconstruction. The next camera trajectory maximizes their weighted sum.</li>
+      <li><b>Hardware.</b> A ROS 2 grasping stack for a Kinova Gen3: YOLOv8-World and SAM pick out the object a user names, GraspNet proposes grasps, plus intrinsic and hand–eye calibration.</li>
+    </ul>
+    <figure class="figure"><img src="assets/img/active3dgs-pipeline.webp" alt="Pipeline: graspness-aware rasterization, uncertainty estimation and next-view planning" width="1600" height="899" loading="lazy"><figcaption>System overview.</figcaption></figure>
+    <figure class="figure"><video src="assets/media/active3dgs-render.mp4" poster="assets/media/active3dgs-render.webp" muted loop playsinline autoplay></video><figcaption>3DGS reconstruction (left) and the rendered field (right).</figcaption></figure>
+  </template>
+
+  <template id="p-go2">
+    <h2>Language-Driven Quadruped Navigation</h2>
+    <p class="modal-meta">HUST, bachelor's thesis, Nov 2025 – Jun 2026. Advisor: Prof. Yiqun Li</p>
+    <img src="assets/img/go2-robot.webp" alt="Unitree Go2 quadruped in the lab" width="1200" height="750">
+    <p>This is an agent architecture rather than an end-to-end VLA policy: a vision-language model, a language model and the Unitree SDK, connected through the OpenMind OM1 runtime.</p>
+    <ul>
+      <li><b>Loop.</b> A VLM describes the camera frame, with a short history and rules such as a minimum safe distance. The LLM may only answer with typed function calls (move with a direction, speed and duration, or return), and every call is checked before it reaches the robot.</li>
+      <li><b>Gating.</b> A small state machine (READY, PENDING, EXECUTING) gates vision requests, so stale descriptions never trigger actions and cloud latency stays out of the low-level control loop.</li>
+      <li><b>Results.</b> After multi-step bilingual commands, the Go2 came back to within 5–15 cm of where it started. It found the lab door in 2 of 5 indoor trials and reached the woods in 4 of 5 outdoor trials at night.</li>
+    </ul>
+  </template>
+
+  <template id="p-armlab">
+    <h2>Armlab: Sorting and Stacking Blocks with a Robot Arm</h2>
+    <p class="modal-meta">University of Michigan, ROB 550 (Robotic Systems Laboratory), Fall 2026</p>
+    <video class="portrait" src="assets/media/armlab.mp4" poster="assets/media/armlab.webp" muted loop playsinline autoplay controls></video>
+    <p>Two runs from the Armlab competition, sped up. In the first (8×), the arm takes apart the starting stacks and rebuilds
+      the blocks into a single stack in rainbow order. In the second (3×), it lifts a whole stack and sets it on top of an
+      already tall tower.</p>
+    <!-- TODO: add what you built (e.g. camera calibration, block detection, kinematics) and how the team placed -->
+  </template>
+</body>
+</html>

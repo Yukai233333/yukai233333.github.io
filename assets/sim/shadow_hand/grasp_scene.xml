@@ -1,0 +1,31 @@
+<mujoco model="dexterous grasping">
+  <include file="right_hand.xml"/>
+
+  <option timestep="0.002" integrator="implicitfast"/>
+  <statistic extent="0.5" center="0.3 0 0.1"/>
+
+  <default>
+    <default class="object">
+      <geom condim="4" priority="1" friction="1.2 0.02 0.002" solref="0.004 1"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <light name="key" pos="0.1 -0.3 1.0" dir="0.2 0.3 -1" directional="true"/>
+    <geom name="table" type="box" pos="0.32 0 -0.015" size="0.30 0.24 0.015" rgba="0.95 0.95 0.95 1"
+      friction="0.9 0.01 0.0001"/>
+
+    <body name="ball" pos="0.44 0.12 0.033">
+      <freejoint/>
+      <geom name="ball" class="object" condim="6" friction="1.2 0.02 0.006" type="sphere" size="0.033" mass="0.05" rgba="0.09 0.45 0.82 1"/>
+    </body>
+    <body name="block" pos="0.33 0 0.035">
+      <freejoint/>
+      <geom name="block" class="object" type="box" size="0.025 0.025 0.035" mass="0.10" rgba="0.94 0.57 0.16 1"/>
+    </body>
+    <body name="can" pos="0.2 -0.14 0.045">
+      <freejoint/>
+      <geom name="can" class="object" type="cylinder" size="0.026 0.045" mass="0.06" rgba="0.82 0.82 0.82 1"/>
+    </body>
+  </worldbody>
+</mujoco>
