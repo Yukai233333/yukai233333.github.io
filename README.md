@@ -94,7 +94,8 @@ assets/sim/
 
 | 想改什么 | 在哪里 |
 |---|---|
-| UMR 论文状态（转投后改成 Under review 等） | 搜 `Under revision` |
+| 论文状态（UMR 转投的会议定了、RSS 2027 出结果后改） | 搜 `paper-venue` |
+| RSS 2027 论文换上图片或视频 | 搜 `search-grasp`：把占位的 `paper-badge` 换成和上面论文一样的 `<a class="thumb">` |
 | 加 Google Scholar / GitHub | 搜 `TODO: add these once the profiles exist`，取消注释并填链接 |
 | 加中文名 | 搜 `Optional: add your Chinese name` |
 | AdaPT 的 BibTeX | 搜 `adapt-bib`，换成 arXiv 官方版（作者全名） |
@@ -102,7 +103,7 @@ assets/sim/
 | News | 搜 `News`，按同样格式加 `<li>` |
 | 灯箱里的视频与说明 | 文件末尾 `<template id="g-…">` |
 | 项目详情弹窗内容 | 文件末尾 `<template id="p-…">` |
-| 更换简历 | 直接覆盖 `assets/Yukai_Qi_CV.pdf` |
+| 更换简历 | 直接覆盖 `assets/Yukai_Qi_CV.pdf`（简历的 LaTeX 源码在 Overleaf；2026-12 版本的副本在网站文件夹旁边的 `resume-2026-12/main.tex`） |
 | 更换照片 | 横幅是 3:1 的裁切：覆盖 `assets/img/yukai-qi-cover-1200.webp` 和 `-2000.webp`（宽 1200 / 2000 px）；点横幅打开的完整照片是 `assets/img/yukai-qi.webp`，尺寸变了就改 `index.html` 里 `class="cover"` 链接的 `data-w` / `data-h`。手机上横幅变成 16:10，人物的位置在 `style.css` 里 `.cover img` 的 `object-position` 调 |
 
 ## 本地预览

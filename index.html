@@ -77,9 +77,10 @@
         <h1 class="name" data-name>Yukai Qi</h1>
         <!-- Optional: add your Chinese name, e.g. <h1 class="name">Yukai Qi <span class="name-cn">中文名</span></h1> -->
         <p>
-          I'm a first-year master's student in <a href="https://robotics.umich.edu/">Robotics</a> at the University of Michigan.
-          I work on humanoid robots, mostly whole-body control and dexterous manipulation, and I'm especially interested in
-          learning these skills from human motion data in a way that carries over to real hardware.
+          I'm a first-year master's student in <a href="https://robotics.umich.edu/">Robotics</a> at the University of Michigan
+          and a graduate researcher in <a href="https://web.eecs.umich.edu/~stellayu/">Stella Yu</a>'s group, where I work on
+          social navigation. My research is on humanoid robots, mostly whole-body control and dexterous manipulation, and I'm
+          especially interested in learning these skills from human motion data in a way that carries over to real hardware.
         </p>
         <p>
           Before Michigan, I spent spring and summer 2026 at <a href="https://noitomrobotics.com/">Noitom Robotics</a> in Shenzhen
@@ -119,7 +120,9 @@
     <section class="section" id="news">
       <h2>News</h2>
       <ul class="news">
+        <li><span class="news-date">Dec 2026</span><span>Co-authored a paper on <a href="#search-grasp">humanoid multi-object search and grasp</a>, now under review at RSS 2027.</span></li>
         <li><span class="news-date">Nov 2026</span><span>Posted a preview of my ongoing work on <a href="#ongoing">whole-body dexterous grasping</a>.</span></li>
+        <li><span class="news-date">Oct 2026</span><span>Joined <a href="https://web.eecs.umich.edu/~stellayu/">Stella Yu</a>'s group at Michigan as a graduate researcher, working on social navigation.</span></li>
         <li><span class="news-date">Sep 2026</span><span><a href="#adapt">AdaPT</a> was accepted to CoRL 2026.</span></li>
         <li><span class="news-date">Aug 2026</span><span>Started my M.S. in Robotics at the University of Michigan.</span></li>
         <li><span class="news-date">Jun 2026</span><span>Graduated from HUST.</span></li>
@@ -149,12 +152,12 @@
           <div class="paper-info">
             <span class="paper-title">Learning Whole-Body Humanoid Manipulation from High-Fidelity Human Motion Data</span>
             <div class="paper-authors" data-authors>
-              <a href="https://scholar.google.com/citations?user=Rvd2OoAAAAAJ&amp;hl=en">Y. Dong</a>*, <strong>Y. Qi*</strong>, Y. Liu, G. Cao,
-              <span class="authors-more">W. Yan, R. Yu, L. Chen, G. Zhao, Y. Gu, Y. Tian, T. Wu, R. Dai,</span>
-              <a href="https://leihan.org/">L. Han</a>
+              <a href="https://scholar.google.com/citations?user=Rvd2OoAAAAAJ&amp;hl=en">Y.&nbsp;Dong</a>*, <strong>Y.&nbsp;Qi*</strong>, Y.&nbsp;Liu, G.&nbsp;Cao,
+              <span class="authors-more">W.&nbsp;Yan, R.&nbsp;Yu, L.&nbsp;Chen, G.&nbsp;Zhao, Y.&nbsp;Gu, Y.&nbsp;Tian, T.&nbsp;Wu, R.&nbsp;Dai,</span>
+              <a href="https://leihan.org/">L.&nbsp;Han</a>
             </div>
-            <!-- Update the status when you resubmit, e.g. <em>Under review</em> -->
-            <div class="paper-venue"><em>Under revision</em>, 2026</div>
+            <!-- Resubmitted after CoRL 2026; add the venue once it is decided, e.g. <em>Under review</em>, ICRA 2027 -->
+            <div class="paper-venue"><em>Under review</em>, 2026</div>
             <div class="paper-links">
               <button class="linklike" type="button" data-gallery-open="g-umr">videos</button> /
               <button class="linklike" type="button" data-toggle="umr-details" aria-expanded="false" aria-controls="umr-details">details</button>
@@ -195,9 +198,9 @@
           <div class="paper-info">
             <a class="paper-title" href="https://arxiv.org/abs/2608.20087" target="_blank" rel="noopener">Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking</a>
             <div class="paper-authors" data-authors>
-              T. Huang*, R. Liu*, J. Ren, H. Wang, F. Jia, <strong>Y. Qi</strong>,
-              <span class="authors-more">K. Yin, W. Zeng, L. Chen, X. Li, T. Wu, K. Li, R. Dai, J. Wang, <a href="https://leihan.org/">L. Han</a>,</span>
-              J. Pang
+              T.&nbsp;Huang*, R.&nbsp;Liu*, J.&nbsp;Ren, H.&nbsp;Wang, F.&nbsp;Jia, <strong>Y.&nbsp;Qi</strong>,
+              <span class="authors-more">K.&nbsp;Yin, W.&nbsp;Zeng, L.&nbsp;Chen, X.&nbsp;Li, T.&nbsp;Wu, K.&nbsp;Li, R.&nbsp;Dai, J.&nbsp;Wang, <a href="https://leihan.org/">L.&nbsp;Han</a>,</span>
+              J.&nbsp;Pang
             </div>
             <div class="paper-venue"><em>CoRL</em>, 2026</div>
             <div class="paper-links">
@@ -237,6 +240,24 @@
                 <figcaption>Rally and serve styles learned from broadcast footage of professional players.</figcaption>
               </figure>
             </div>
+          </div>
+        </article>
+
+        <!-- ---------- Humanoid multi-object search and grasp (RSS 2027 submission) ---------- -->
+        <article class="paper" id="search-grasp">
+          <div class="paper-media">
+            <!-- No figure yet: a plain placeholder. Once there is an image or video, replace this div with an
+                 <a class="thumb"> like the papers above. -->
+            <div class="thumb paper-badge" aria-hidden="true"><span>RSS 2027</span><small>under review</small></div>
+          </div>
+          <div class="paper-info">
+            <span class="paper-title">A System for Generalized Multi-object Search and Grasp in Unknown Scenes with Humanoid Robots</span>
+            <div class="paper-authors" data-authors>
+              R.&nbsp;Liu, X.&nbsp;Tang,
+              <span class="authors-more">T.&nbsp;Huang, X.&nbsp;Zhao, F.&nbsp;Jia, H.&nbsp;Wang, J.&nbsp;Ren, J.&nbsp;Ma,</span>
+              <strong>Y.&nbsp;Qi</strong>, X.&nbsp;Zhang, K.&nbsp;Li, R.&nbsp;Dai, <a href="https://leihan.org/">L.&nbsp;Han</a>, L.&nbsp;Chen
+            </div>
+            <div class="paper-venue"><em>Under review</em>, RSS 2027</div>
           </div>
         </article>
 
@@ -310,6 +331,14 @@
     <section class="section" id="experience">
       <h2>Experience</h2>
       <div class="cv-list">
+        <div class="cv-row">
+          <div class="cv-when">Oct 2026 – Present</div>
+          <div class="cv-what">
+            <div><strong>University of Michigan</strong>, Ann Arbor</div>
+            <div>Graduate Researcher in <a href="https://web.eecs.umich.edu/~stellayu/">Prof. Stella Yu</a>'s group</div>
+            <div class="cv-desc">Social navigation: robots that move safely and naturally among people, using whole-body control and a real-to-sim-to-real pipeline.</div>
+          </div>
+        </div>
         <div class="cv-row">
           <div class="cv-when">Apr – Aug 2026</div>
           <div class="cv-what">
@@ -385,7 +414,7 @@
           <h3 class="h3">Skills</h3>
           <dl class="skills">
             <dt>Learning and control</dt>
-            <dd>PyTorch, reinforcement learning (PPO, asymmetric actor–critic, policy distillation), imitation from human motion, motion retargeting and IK, sim-to-real transfer</dd>
+            <dd>PyTorch, reinforcement learning (PPO, asymmetric actor–critic, policy distillation), imitation from human motion, whole-body control, motion retargeting and IK, sim-to-real and real-to-sim-to-real transfer</dd>
             <dt>Robotics and simulation</dt>
             <dd>ROS 2, Isaac Lab, MuJoCo, Unitree G1, Dobot Atom, Kinova Gen3, optical-inertial motion capture</dd>
             <dt>Perception and 3D</dt>
