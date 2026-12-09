@@ -114,7 +114,11 @@ npx serve .
 
 ## 部署到 GitHub Pages
 
-网站发布在 GitHub 仓库 [Yukai233333/PersonalWebpage](https://github.com/Yukai233333/PersonalWebpage)（分支 `main`），网址 https://yukai233333.github.io/PersonalWebpage/ 。本文件夹就是这个仓库的本地副本。`.nojekyll` 让 GitHub 原样发布文件，不做 Jekyll 处理；`.gitattributes` 让 git 不改换行符，发布的文件和本地测试的完全一样。
+网站发布在 GitHub 仓库 [Yukai233333/yukai233333.github.io](https://github.com/Yukai233333/yukai233333.github.io)（分支 `main`），网址 https://yukai233333.github.io/ 。本文件夹就是这个仓库的本地副本。仓库名必须是全小写的 `yukai233333.github.io`，网站才会放在根地址（GitHub 规定：用户名里有大写字母时，仓库名里要写成小写）。
+
+2026 年 12 月之前仓库叫 `PersonalWebpage`，网址是 `https://yukai233333.github.io/PersonalWebpage/`。GitHub 不会替改名后的仓库转发旧网址，所以由 `404.html` 来转：GitHub Pages 遇到找不到的地址都会显示这个页面，它把 `/PersonalWebpage/...` 开头的地址跳到新网址的同一页，其他地址显示“页面不存在”。
+
+`.nojekyll` 让 GitHub 原样发布文件，不做 Jekyll 处理；`.gitattributes` 让 git 不改换行符，发布的文件和本地测试的完全一样。
 
 以后改了内容，在本文件夹里运行下面这行，一两分钟后网站就会更新：
 
@@ -130,10 +134,9 @@ Pages 的设置在仓库 Settings → Pages：Source 是 Deploy from a branch，
 
 **正式公开时：**
 1. 删掉上面那行 `robots`
-2. 把 `og:image` 改成绝对地址 `https://yukai233333.github.io/PersonalWebpage/assets/img/og.jpg`，分享链接时才会显示预览图
+2. 把 `og:image` 改成绝对地址 `https://yukai233333.github.io/assets/img/og.jpg`，分享链接时才会显示预览图
 3. 考虑一下 `assets/Yukai_Qi_CV.pdf` 里的电话号码要不要保留
 4. 提交并推送
-5. （可选）想要更短的网址 `yukai233333.github.io`：把仓库改名为 `Yukai233333.github.io`（仓库 Settings → General → Repository name），第 2 步的地址也相应去掉 `/PersonalWebpage`
 
 ## 第三方组件与许可
 

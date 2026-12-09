@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · Yukai Qi</title>
+  <meta name="robots" content="noindex">
+  <script>
+    // GitHub Pages answers every address it can't find with this page.
+    // Until Dec 2026 the site lived at yukai233333.github.io/PersonalWebpage/; links to that old address
+    // land here and are sent on to the same page at the root (the jump happens at the end of <body>).
+    // Everything else gets the "not found" message.
+    (function () {
+      var root = document.documentElement;
+      try {
+        var t = localStorage.getItem('theme');
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        root.dataset.theme = t;
+      } catch (e) {}
+      var old = location.pathname.match(/^\/PersonalWebpage(\/.*)?$/i);
+      if (!old) return;
+      window.movedTo = (old[1] || '/') + location.search + location.hash;
+      root.style.visibility = 'hidden';  // no flash of this page while the new one loads
+    })();
+  </script>
+  <style>
+    @font-face { font-family: "Lato"; src: url("/assets/fonts/lato-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+    :root, [data-theme="light"] { color-scheme: light; --bg: #ffffff; --text: #1b1b1b; --muted: #666666; --link: #1772d0; --hover: #f09228; }
+    [data-theme="dark"] { color-scheme: dark; --bg: #151515; --text: #e4e4e4; --muted: #a3a3a3; --link: #6aaeff; --hover: #f5a742; }
+    body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; box-sizing: border-box;
+           background: var(--bg); color: var(--text); font: 16px/1.6 "Lato", "Helvetica Neue", Arial, sans-serif; text-align: center; }
+    h1 { margin: 0 0 8px; font-size: 22px; font-weight: 400; }
+    p { margin: 0; color: var(--muted); overflow-wrap: anywhere; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover, a:focus-visible { color: var(--hover); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Page not found</h1>
+    <p>There is nothing at this address. <a href="/">Go to Yukai Qi's homepage</a></p>
+  </main>
+  <script>
+    // Jump only now, with the page complete: starting a navigation stops the parser, so if the jump never
+    // finishes (a browser that downloads the PDF instead of opening it), the notice below is what stays.
+    if (window.movedTo) {
+      document.title = 'Moved · Yukai Qi';
+      document.querySelector('h1').textContent = 'This page has moved';
+      var p = document.querySelector('main p'), a = document.createElement('a');
+      a.href = window.movedTo;
+      a.textContent = location.host + window.movedTo;
+      p.textContent = 'New address: ';
+      p.appendChild(a);
+      setTimeout(function () { document.documentElement.style.visibility = ''; }, 1500);  // still here after a moment? show it
+      location.replace(window.movedTo);
+    }
+  </script>
+</body>
+</html>
