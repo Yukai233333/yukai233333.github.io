@@ -262,9 +262,9 @@
         <!-- ---------- Ongoing work (not released yet) ---------- -->
         <article class="paper highlighted" id="ongoing" data-hover-video>
           <div class="paper-media">
-            <!-- cover = title card of the video; hover plays a 15 s preview; click opens the full video -->
+            <!-- cover = opening shot of the video (the hand lifting a toy elephant); hover plays a 14 s montage; click opens the full video -->
             <a class="thumb" href="assets/media/dexgrasp.mp4" data-gallery="g-ongoing" aria-label="Watch the full video of the ongoing work">
-              <img src="assets/media/dexgrasp-cover.webp" alt="Title card: Whole-Body Dexterous Grasping, Unitree G1 humanoid with BrainCo Revo2 and Wuji hands" width="1280" height="720" loading="lazy">
+              <img src="assets/media/dexgrasp-cover.webp" alt="The G1's BrainCo Revo2 hand lifting a toy elephant in simulation" width="1280" height="720" loading="lazy">
               <video data-src="assets/media/dexgrasp-preview.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
             </a>
           </div>
@@ -272,14 +272,15 @@
             <span class="paper-title">Whole-Body Dexterous Grasping</span>
             <div class="paper-venue"><em>Ongoing work</em>, 2026</div>
             <div class="paper-links">
-              <button class="linklike" type="button" data-gallery-open="g-ongoing">video (1:48)</button> /
+              <button class="linklike" type="button" data-gallery-open="g-ongoing">video (1:42)</button> /
               <a href="mailto:yukaiq@umich.edu?subject=Whole-body%20dexterous%20grasping">ask me about it</a>
             </div>
             <p class="paper-desc">
               A whole-body grasping policy for the Unitree G1 that tracks human grasping motions with two different dexterous
               hands, the BrainCo Revo2 and the Wuji Hand. Each hand gets its own policy: the Revo2 policy is trained on
-              <b>3,653</b> motions of 71 objects and the Wuji policy on <b>1,003</b> motions of 45 objects. Every clip in the video
-              is a successful rollout in physics simulation, played at 1×. Not released yet.
+              <b>3,653</b> motions of 71 objects and the Wuji policy on <b>1,003</b> motions of 45 objects. The video shows MuJoCo
+              rollouts with the Revo2: carrying objects 2–5 m while walking, motions from the GRAB dataset, and new start
+              positions for an object (24 of 26 rollouts succeed). Not released yet.
             </p>
           </div>
         </article>
@@ -312,15 +313,15 @@
         </article>
 
         <article class="project" data-hover-video>
-          <button class="thumb project-thumb" type="button" data-project="p-armlab" aria-label="Details: Armlab, sorting and stacking blocks with a robot arm">
-            <img src="assets/media/armlab-preview.webp" alt="A robot arm beside a rainbow-ordered block stack, and a block tower taller than the arm" width="960" height="540" loading="lazy">
-            <!-- both competition runs side by side, sped up 8x and 3x -->
-            <video data-src="assets/media/armlab-preview.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          <button class="thumb project-thumb" type="button" data-project="p-rob550" aria-label="Details: ROB 550, Armlab and Botlab competitions">
+            <img src="assets/media/rob550-preview.webp" alt="Left: a robot arm placing a stack of blocks on a tall tower. Right: an MBot lifting a block onto another with a small forklift." width="960" height="540" loading="lazy">
+            <!-- Armlab: both competition runs side by side (8x, 3x), then Botlab: the MBot run (4x) -->
+            <video data-src="assets/media/rob550-preview.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
           </button>
-          <h3 class="project-title"><button class="linklike" type="button" data-project="p-armlab">Armlab: Sorting and Stacking Blocks with a Robot Arm</button></h3>
-          <p class="project-meta">University of Michigan, ROB 550, 2026</p>
-          <p class="project-desc">From the course competition: the arm rebuilds scattered blocks into a rainbow-ordered stack, then lifts a whole stack onto a tall tower.</p>
-          <p class="project-tags">robot arm · perception · pick-and-place</p>
+          <h3 class="project-title"><button class="linklike" type="button" data-project="p-rob550">ROB 550: Armlab and Botlab Competitions</button></h3>
+          <p class="project-meta">University of Michigan, 2026</p>
+          <p class="project-desc">Course competitions: a robot arm builds a rainbow stack and a tall tower, and an MBot stacks tagged blocks with a small forklift.</p>
+          <p class="project-tags">robot arm · MBot · perception · pick-and-place</p>
         </article>
       </div>
     </section>
@@ -450,7 +451,7 @@
     <figure data-src="assets/media/adapt-rally.mp4" data-poster="assets/media/adapt-rally.webp">AdaPT: a humanoid rally in a style learned from broadcast video.</figure>
   </template>
   <template id="g-ongoing">
-    <figure data-src="assets/media/dexgrasp.mp4" data-poster="assets/media/dexgrasp-cover.webp" data-w="1280" data-h="720">Whole-body dexterous grasping on a Unitree G1 with BrainCo Revo2 and Wuji hands. Physics simulation; every clip is a successful rollout, played at 1×.</figure>
+    <figure data-src="assets/media/dexgrasp.mp4" data-poster="assets/media/dexgrasp-cover.webp" data-w="1280" data-h="720">Whole-body dexterous manipulation on a Unitree G1 with BrainCo Revo2 hands, in MuJoCo simulation: walking pick-and-place, motions from the GRAB dataset, and new start positions for an object. The playback speed is marked in the corner of each clip.</figure>
   </template>
 
   <!-- ===================== Project details (dialog content) ===================== -->
@@ -480,14 +481,20 @@
     </ul>
   </template>
 
-  <template id="p-armlab">
-    <h2>Armlab: Sorting and Stacking Blocks with a Robot Arm</h2>
+  <template id="p-rob550">
+    <h2>ROB 550: Armlab and Botlab Competitions</h2>
     <p class="modal-meta">University of Michigan, ROB 550 (Robotic Systems Laboratory), Fall 2026</p>
+    <h3>Armlab</h3>
     <video class="portrait" src="assets/media/armlab.mp4" poster="assets/media/armlab.webp" muted loop playsinline autoplay controls></video>
     <p>Two runs from the Armlab competition, sped up. In the first (8×), the arm takes apart the starting stacks and rebuilds
       the blocks into a single stack in rainbow order. In the second (3×), it lifts a whole stack and sets it on top of an
       already tall tower.</p>
     <!-- TODO: add what you built (e.g. camera calibration, block detection, kinematics) and how the team placed -->
+    <h3>Botlab</h3>
+    <video src="assets/media/botlab.mp4" poster="assets/media/botlab.webp" muted loop playsinline autoplay controls></video>
+    <p>A run from the Botlab competition, sped up 4×. The MBot drives through a walled course, picks up tagged blocks
+      with a small forklift and stacks them.</p>
+    <!-- TODO: written from the video only; add what you built (e.g. SLAM, path planning, block detection) and how the team placed -->
   </template>
 </body>
 </html>

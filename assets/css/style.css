@@ -223,6 +223,7 @@ span.paper-title { color: var(--text); }
 .modal-content { padding: 22px 28px 28px; }
 .modal-content h2 { margin: 0; padding-right: 30px; font-size: 24px; font-weight: 400; }
 .modal-meta { margin: 4px 0 0; color: var(--muted); }
+.modal-content h3 { margin: 28px 0 0; font-size: 17px; font-weight: 700; }
 .modal-content > video, .modal-content > img { display: block; width: 100%; height: auto; margin-top: 16px; border: 1px solid var(--line); background: #000; }
 /* phone-shot (vertical) video: as tall as fits, centred */
 .modal-content > video.portrait { width: min(100%, calc(min(70vh, 640px) * 9 / 16)); height: auto; aspect-ratio: 9 / 16; margin: 16px auto 0; }
