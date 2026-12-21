@@ -141,11 +141,11 @@
         <!-- ---------- Whole-body manipulation (co-first author) ---------- -->
         <article class="paper highlighted" id="whole-body" data-hover-video>
           <div class="paper-media">
-            <a class="thumb" href="assets/media/umr-real.mp4" data-gallery="g-umr" aria-label="Watch the videos for this paper">
+            <button class="thumb" type="button" data-gallery="g-umr" aria-label="Watch the videos for this paper">
               <img src="assets/media/umr-handover.webp" alt="Unitree G1 with dexterous hands handing a can to a person" width="960" height="540" loading="lazy">
               <!-- all real-robot clips in one video (43 s): can, bottle, bowl, then two multi-object tasks -->
               <video data-src="assets/media/umr-real.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-            </a>
+            </button>
           </div>
           <div class="paper-info">
             <span class="paper-title">Learning Whole-Body Humanoid Manipulation from High-Fidelity Human Motion Data</span>
@@ -188,10 +188,10 @@
         <!-- ---------- AdaPT (CoRL 2026) ---------- -->
         <article class="paper" id="adapt" data-hover-video>
           <div class="paper-media">
-            <a class="thumb" href="assets/media/adapt-rally.mp4" data-gallery="g-adapt" aria-label="Watch the AdaPT video">
+            <button class="thumb" type="button" data-gallery="g-adapt" aria-label="Watch the AdaPT video">
               <img src="assets/media/adapt-rally.webp" alt="Humanoid robot playing a tennis rally on an indoor court" width="960" height="540" loading="lazy">
               <video data-src="assets/media/adapt-rally.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-            </a>
+            </button>
           </div>
           <div class="paper-info">
             <a class="paper-title" href="https://arxiv.org/abs/2608.20087" target="_blank" rel="noopener">Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking</a>
@@ -244,8 +244,9 @@
         <!-- ---------- Humanoid multi-object search and grasp (RSS 2027 submission) ---------- -->
         <article class="paper" id="search-grasp">
           <div class="paper-media">
-            <!-- No figure yet: a plain placeholder. Once there is an image or video, replace this div with an
-                 <a class="thumb"> like the papers above. -->
+            <!-- No figure yet: a plain placeholder. Once there is an image or video, replace this div with a
+                 <button class="thumb" type="button" data-gallery="…"> like the papers above (not a link to the
+                 .mp4, so the video is not one click away from a download). -->
             <div class="thumb paper-badge" aria-hidden="true"><span>RSS 2027</span><small>under review</small></div>
           </div>
           <div class="paper-info">
@@ -263,10 +264,10 @@
         <article class="paper highlighted" id="ongoing" data-hover-video>
           <div class="paper-media">
             <!-- cover = opening shot of the video (the hand lifting a toy elephant); hover plays a 14 s montage; click opens the full video -->
-            <a class="thumb" href="assets/media/dexgrasp.mp4" data-gallery="g-ongoing" aria-label="Watch the full video of the ongoing work">
+            <button class="thumb" type="button" data-gallery="g-ongoing" aria-label="Watch the full video of the ongoing work">
               <img src="assets/media/dexgrasp-cover.webp" alt="The G1's BrainCo Revo2 hand lifting a toy elephant in simulation" width="1280" height="720" loading="lazy">
               <video data-src="assets/media/dexgrasp-preview.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-            </a>
+            </button>
           </div>
           <div class="paper-info">
             <span class="paper-title">Whole-Body Dexterous Grasping</span>
@@ -458,7 +459,7 @@
   <template id="p-3dgs">
     <h2>Grasp-Aware Active 3D Gaussian Splatting</h2>
     <p class="modal-meta">University of Notre Dame (iSURE), Jun – Sep 2025. Advisor: Prof. Mengxue Hou</p>
-    <video src="assets/media/active3dgs-grasp.mp4" poster="assets/media/active3dgs-grasp.webp" muted loop playsinline autoplay controls></video>
+    <video src="assets/media/active3dgs-grasp.mp4" poster="assets/media/active3dgs-grasp.webp" muted loop playsinline autoplay controls controlslist="nodownload"></video>
     <p>The question: can a 3D scene representation tell a robot where to look next so that it grasps better?</p>
     <ul>
       <li><b>Graspness in 3D.</b> Each Gaussian gets a learnable graspness value, and a modified rasterizer renders a graspness map next to RGB and depth. It is supervised by GraspNet, so graspability lives in the 3D representation instead of being re-detected in every image.</li>
@@ -485,13 +486,13 @@
     <h2>ROB 550: Armlab and Botlab Competitions</h2>
     <p class="modal-meta">University of Michigan, ROB 550 (Robotic Systems Laboratory), Fall 2026</p>
     <h3>Armlab</h3>
-    <video class="portrait" src="assets/media/armlab.mp4" poster="assets/media/armlab.webp" muted loop playsinline autoplay controls></video>
+    <video class="portrait" src="assets/media/armlab.mp4" poster="assets/media/armlab.webp" muted loop playsinline autoplay controls controlslist="nodownload"></video>
     <p>Two runs from the Armlab competition, sped up. In the first (8×), the arm takes apart the starting stacks and rebuilds
       the blocks into a single stack in rainbow order. In the second (3×), it lifts a whole stack and sets it on top of an
       already tall tower.</p>
     <!-- TODO: add what you built (e.g. camera calibration, block detection, kinematics) and how the team placed -->
     <h3>Botlab</h3>
-    <video src="assets/media/botlab.mp4" poster="assets/media/botlab.webp" muted loop playsinline autoplay controls></video>
+    <video src="assets/media/botlab.mp4" poster="assets/media/botlab.webp" muted loop playsinline autoplay controls controlslist="nodownload"></video>
     <p>A run from the Botlab competition, sped up 4×. The MBot drives through a walled course, picks up tagged blocks
       with a small forklift and stacks them.</p>
     <!-- TODO: written from the video only; add what you built (e.g. SLAM, path planning, block detection) and how the team placed -->

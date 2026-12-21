@@ -90,7 +90,7 @@
         width: +f.dataset.w || 1280,
         height: +f.dataset.h || 720,
         caption: f.innerHTML.trim(),
-        attr: { muted: '', loop: '', playsinline: '' }
+        attr: { muted: '', loop: '', playsinline: '', controlslist: 'nodownload' }
       };
     });
   }
@@ -101,12 +101,19 @@
     if (fromEl) items[0].element = fromEl;
     bp.open({ items: items, el: fromEl || undefined, intro: fromEl ? undefined : 'fadeup' });
   }
-  $$('a.thumb[data-gallery]').forEach(function (a) {
+  $$('.thumb[data-gallery]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       e.preventDefault();
       stop(a);
       openGallery(a.dataset.gallery, a);
     });
+  });
+
+  // No one-click downloads of the videos: the players hide their download button (controlslist="nodownload" here
+  // and in the project dialogs), the thumbnails are buttons rather than links to the .mp4 files, and right-click
+  // menus ("Save video as…") are off on videos and thumbnails. Someone determined can still get the files.
+  document.addEventListener('contextmenu', function (e) {
+    if (e.target.closest && e.target.closest('video, .thumb')) e.preventDefault();
   });
   $$('[data-gallery-open]').forEach(function (b) {
     b.addEventListener('click', function () {
